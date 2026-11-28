@@ -28,6 +28,11 @@
   /* Typography */
   --font-heading: var(--font-geist-sans), "Montserrat", sans-serif;
   --font-body: var(--font-geist-sans), "Inter", sans-serif;
+  --site-header-height: 83px;
+}
+
+@media (max-width: 560px) {
+  :root { --site-header-height: 75px; }
 }
 
 html,

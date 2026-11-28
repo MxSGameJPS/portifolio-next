@@ -1,6 +1,7 @@
 /* ============ Portfolio Section ============ */
 .section {
-  padding: 7.5rem clamp(1.5rem, 4vw, 4.5rem);
+  --gallery-slide-distance: clamp(185px, 30svh, 260px);
+  padding: 6rem clamp(.75rem, 2.5vw, 3rem);
   background: #efe9df;
   color: #171717;
 }
@@ -40,79 +41,19 @@
   line-height: 1.7;
 }
 
-/* ---------- Tabs ---------- */
-.tabs {
-  width: fit-content;
-  display: flex;
-  justify-content: center;
-  gap: 0.25rem;
-  margin: 0 auto 3.5rem;
-  padding: 0.35rem;
-  border: 1px solid rgba(23, 23, 23, 0.1);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.42);
-}
-
-.tabButton {
-  position: relative;
-  border: none;
-  border-radius: 999px;
-  background: transparent;
-  color: #4e4942;
-  padding: 0.72rem 1.4rem;
-  cursor: pointer;
-  font-family: var(--font-heading);
-  font-size: 0.92rem;
+.skipGallery {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #68461c;
+  font-size: .85rem;
   font-weight: 700;
-  transition: color 0.25s ease, background 0.25s ease;
+  text-decoration: underline;
+  text-underline-offset: .25em;
 }
 
-.tabButton:hover {
-  color: #171717;
-}
-
-.tabButton:focus-visible {
-  outline: 2px solid #8a5c1b;
-  outline-offset: 3px;
-}
-
-.activeTab {
-  color: #171717;
-  background: #fffaf2;
-}
-
-.tabUnderline {
-  position: absolute;
-  left: 1.25rem;
-  right: 1.25rem;
-  bottom: 0.25rem;
-  height: 2px;
-  border-radius: 2px;
-  background: #8a5c1b;
-}
-
-/* ---------- Grid ---------- */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
-  max-width: 1320px;
-  margin: 0 auto 3.25rem;
-  animation: portfolioGridIn 0.24s ease both;
-}
-
-.featuredItem {
-  grid-column: 1 / -1;
-}
-
-.cardLink {
-  display: block;
-  height: 100%;
-  text-decoration: none;
-}
-
-/* ---------- CTA ---------- */
 .ctaButton {
+  scroll-margin-top: calc(var(--site-header-height) + 1rem);
   width: fit-content;
   display: flex;
   align-items: center;
@@ -143,21 +84,9 @@
   transform: translateX(3px);
 }
 
-@keyframes portfolioGridIn {
-  from {
-    opacity: 0.9;
-    transform: translateY(4px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ============ Responsive ============ */
 @media (max-width: 768px) {
   .section {
-    padding: 5.5rem 1rem;
+    padding: 4rem .75rem;
   }
 
   .headingWrap {
@@ -175,35 +104,6 @@
     font-size: 1rem;
   }
 
-  .tabs {
-    width: 100%;
-    overflow-x: auto;
-    justify-content: flex-start;
-    margin-bottom: 2rem;
-    scrollbar-width: none;
-  }
-
-  .tabs::-webkit-scrollbar {
-    display: none;
-  }
-
-  .tabButton {
-    flex: 0 0 auto;
-    font-size: 0.82rem;
-    padding: 0.65rem 1rem;
-  }
-
-  .tabUnderline {
-    left: 0.9rem;
-    right: 0.9rem;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    margin-bottom: 2.25rem;
-  }
-
   .ctaButton {
     width: 100%;
     justify-content: center;
@@ -211,7 +111,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .grid {
-    animation: none;
-  }
+  .ctaButton,
+  .ctaButton span { transition: none; }
 }

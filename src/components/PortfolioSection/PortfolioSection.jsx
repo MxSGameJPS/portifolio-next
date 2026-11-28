@@ -1,21 +1,19 @@
 import data from "./projetosData.json";
-import PortfolioTabs from "./PortfolioTabs";
+import Link from "next/link";
+import styles from "./portfolioSection.module.css";
+import SpiralGallery from "../SpiralGallery/SpiralGallery";
 
-const TABS = [
-  { key: "web", label: "Web & SaaS", tag: "Web" },
-  { key: "backend", label: "APIs & Backend", tag: "API - BackEnd" },
-  { key: "mobile", label: "Mobile", tag: "Mobile" },
-];
-
-const PRIMARY = new Set(["Rota Viva App"]);
-
-const FLAGSHIP = new Set([
-  "SocialJurídico",
-  "Rota Viva",
-  "Rota Viva App",
-  "API Social Jurídico",
-  "Vida Leve",
+const FEATURED_SUMMARIES = new Map([
+  [7, "Plataforma que conecta clientes e advogados com apoio de IA generativa."],
+  [27, "Aplicativo que reúne turismo, comércio e eventos de várias cidades."],
+  [26, "Site de marca da Rota Viva, com identidade Dia/Noite e animações em GSAP."],
+  [24, "API multi-tenant para consulta e acompanhamento de processos públicos."],
+  [5, "Aplicativo que transforma registros de atividades e metas de saúde em dados visuais."],
 ]);
+
+const HOME_CATEGORIES = new Set(["Web", "Mobile", "API - BackEnd", "Api - BackEnd"]);
+const FEATURED_ORDER = new Map([...FEATURED_SUMMARIES.keys()].map((id, index) => [id, index]));
+const showcaseRank = (project) => FEATURED_ORDER.get(project.id) ?? FEATURED_ORDER.size;
 
 const TECH_KEYWORDS = [
   "Next.js",
@@ -49,29 +47,34 @@ function pickTech(stack = []) {
   return cleaned.slice(0, 4);
 }
 
-function getProjects(tag) {
-  const list = data.portfolio.filter(
-    (project) =>
-      project.importance === "1" &&
-      (project.tag === tag ||
-        (tag === "API - BackEnd" && project.tag === "Api - BackEnd")),
-  );
-
-  const rank = (project) =>
-    (PRIMARY.has(project.name) ? 2 : 0) +
-    (FLAGSHIP.has(project.name) ? 1 : 0);
-
-  return [...list].sort((a, b) => rank(b) - rank(a));
-}
-
 export default function PortfolioSection() {
-  // Only send card fields to the browser; full case studies stay on the server.
-  const projectsByTab = Object.fromEntries(TABS.map((tab) => [
-    tab.key, getProjects(tab.tag).map((project) => ({
-      id: project.id, name: project.name, category: project.category,
-      description: project.description, image: project.image || null,
+  const projects = data.portfolio
+    .filter((project) => project.importance === "1" && HOME_CATEGORIES.has(project.tag))
+    .sort((a, b) => showcaseRank(a) - showcaseRank(b))
+    .map((project) => ({
+      id: project.id,
+      name: project.name,
+      category: project.category,
+      summary: FEATURED_SUMMARIES.get(project.id),
+      cover: project.image,
       tech: pickTech(project.tech_stack),
-    })),
-  ]));
-  return <PortfolioTabs projectsByTab={projectsByTab} />;
+      href: `/portfolio/${project.id}`,
+    }));
+
+  return (
+    <section className={styles.section} id="portfolio">
+      <div className={styles.headingWrap}>
+        <span className={styles.eyebrow}>Projetos selecionados</span>
+        <h2 className={styles.title}>Software que saiu do código e virou produto.</h2>
+        <p className={styles.description}>
+          Explore {projects.length} projetos de SaaS, aplicativos, sistemas web e APIs.
+        </p>
+        <a className={styles.skipGallery} href="#todos-os-projetos">Pular galeria ↓</a>
+      </div>
+      <SpiralGallery items={projects} title="Projetos selecionados" action="Ver estudo de caso" />
+      <Link id="todos-os-projetos" prefetch={false} href="/portfolio" className={styles.ctaButton}>
+        Ver todos os projetos <span aria-hidden="true">→</span>
+      </Link>
+    </section>
+  );
 }
