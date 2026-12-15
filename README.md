@@ -9,6 +9,8 @@ Este é meu site pessoal e portfólio profissional, desenvolvido para apresentar
 
 🌐 **Site:** [saulopavanello.com.br](https://saulopavanello.com.br)
 
+Membro do [GitHub Developer Program](https://docs.github.com/pt/integrations/concepts/github-developer-program) desde dezembro de 2026, com interesse em ferramentas para desenvolvedores e integrações com a plataforma.
+
 ## 🛠️ Tecnologias Utilizadas
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
