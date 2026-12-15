@@ -199,6 +199,14 @@ export default function AboutPage() {
                 fazendo sentido depois do lançamento.
               </p>
               <p>
+                Desde dezembro de 2026, sou membro do{" "}
+                <a href="https://docs.github.com/pt/integrations/concepts/github-developer-program" target="_blank" rel="noopener noreferrer" className={styles.programLink}>
+                  GitHub Developer Program
+                </a>
+                , com interesse em ferramentas para desenvolvedores e integrações
+                com a plataforma.
+              </p>
+              <p>
                 Trabalho a partir de Dois Irmãos — RS, com atendimento próximo a
                 empresas de Ivoti, Novo Hamburgo, Estância Velha, Sapiranga, Campo
                 Bom, São Leopoldo e demais cidades do Vale dos Sinos. Para o restante
