@@ -753,3 +753,15 @@
     transition: none;
   }
 }
+
+.programLink {
+  color: #76501e;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.programLink:focus-visible {
+  outline: 2px solid #76501e;
+  outline-offset: 3px;
+}
