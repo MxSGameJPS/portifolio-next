@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import styles from "./solutions.module.css";
 import data from "./solutions.json";
 import { FaChevronDown } from "react-icons/fa";
@@ -18,6 +18,20 @@ export default function Solutions() {
   const initialCategory = data[0];
   const [expandedCategory, setExpandedCategory] = useState(initialCategory?.id);
   const [selectedItem, setSelectedItem] = useState(initialCategory?.items?.[0] || null);
+
+  const panelRef = useRef(null);
+
+  const selectItem = (item) => {
+    setSelectedItem(item);
+    // Em uma coluna o painel fica abaixo da lista: leva a pessoa até ele.
+    if (window.matchMedia("(max-width: 920px)").matches) {
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      panelRef.current?.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "start",
+      });
+    }
+  };
 
   const toggleCategory = (id) => {
     if (expandedCategory === id) return;
@@ -84,7 +98,7 @@ export default function Solutions() {
                             className={`${styles.itemButton} ${
                               active ? styles.activeItem : ""
                             }`}
-                            onClick={() => setSelectedItem(item)}
+                            onClick={() => selectItem(item)}
                             aria-pressed={active}
                           >
                             {active && (
@@ -102,6 +116,7 @@ export default function Solutions() {
           </div>
 
           <div
+            ref={panelRef}
             className={styles.contentPanel}
             role="region"
             aria-live="polite"

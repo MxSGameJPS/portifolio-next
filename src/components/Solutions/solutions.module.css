@@ -159,6 +159,10 @@
   overflow: hidden;
 }
 
+.itemList[hidden] {
+  display: none;
+}
+
 .itemButton {
   position: relative;
   width: 100%;
@@ -356,6 +360,7 @@
 
   .contentPanel {
     min-height: 0;
+    scroll-margin-top: calc(var(--site-header-height) + 1rem);
   }
 }
 
