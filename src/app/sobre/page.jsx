@@ -68,6 +68,12 @@ const proof = [
     value: "React Pro · Udemy",
     text: "Curso de React construído com uma abordagem prática e baseada em projetos.",
   },
+  {
+    label: "Open source",
+    value: "CryptoBridge",
+    text: "Toolkit de pesquisa para descobrir e inventariar criptografia em projetos JavaScript e Node.js, publicado no npm.",
+    href: "/portfolio/31",
+  },
 ];
 
 const principles = [
@@ -292,6 +298,11 @@ export default function AboutPage() {
                   <span>{item.label}</span>
                   <strong>{item.value}</strong>
                   <p>{item.text}</p>
+                  {item.href && (
+                    <Link href={item.href} className={styles.proofLink}>
+                      Ver case <PiArrowUpRightBold aria-hidden="true" />
+                    </Link>
+                  )}
                 </article>
               ))}
             </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import ServicePage from "../_services/ServicePage";
 import { faqItems } from "./data";
 import {
@@ -147,6 +148,11 @@ export default function SecurityPage() {
       infoParagraphs={[
         "Todo sistema exposto na internet é alvo. Meu trabalho é dificultar ao máximo: aplico proteções contra os ataques mais comuns, login seguro e controle de quem acessa o quê, sem atrapalhar o usuário.",
         "Também cuido dos dados: senha criptografada, informação sensível protegida e tratamento adequado à LGPD. Uma auditoria mostra onde estão os pontos fracos e o que corrigir antes que virem prejuízo.",
+        <>
+          Também pesquiso o tema: mantenho o{" "}
+          <Link href="/portfolio/31">CryptoBridge</Link>, um toolkit open source
+          que mapeia o uso de criptografia em projetos JavaScript e Node.js.
+        </>,
       ]}
       featuresHeading="O que eu protejo"
       features={features}

@@ -29,6 +29,20 @@ Membro do [GitHub Developer Program](https://docs.github.com/pt/integrations/con
 
 ## 💼 Projetos em Destaque
 
+### CryptoBridge
+
+![CryptoBridge](/public/Projetos/cryptobridge.png)
+
+Toolkit open source (Research Preview) que descobre e inventaria o uso de criptografia em projetos JavaScript e Node.js.
+
+🔗 **Portal:** [cryptobridge001.vercel.app](https://cryptobridge001.vercel.app/pt-br/)
+
+🔗 **Repositório:** [github.com/MxSGameJPS/cryptobridge](https://github.com/MxSGameJPS/cryptobridge)
+
+**Tecnologias:** JavaScript (ESM), Node.js 22 e 24, Web Crypto, CycloneDX, npm.
+
+---
+
 ### Smile Pet Shop
 
 ![Smile Pet Shop](/public/Projetos/SmilePetShop.png)

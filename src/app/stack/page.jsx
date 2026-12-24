@@ -132,6 +132,29 @@ const capabilities = [
       "Lighthouse",
     ],
   },
+  {
+    number: "07",
+    title: "Open source & Segurança de software",
+    description:
+      "Ferramentas para outros desenvolvedores exigem contrato claro, documentação e limites explícitos. É o que pratico no CryptoBridge, toolkit de pesquisa que mapeia o uso de criptografia em projetos JavaScript e Node.js.",
+    responsibilities: [
+      "Pacotes npm e ferramentas de linha de comando",
+      "Análise estática de código",
+      "Inventário criptográfico (CBOM)",
+      "CI e segurança da cadeia de dependências",
+    ],
+    technologies: [
+      "Node.js",
+      "npm",
+      "Web Crypto",
+      "CycloneDX",
+      "MCP",
+      "GitHub Actions",
+      "CodeQL",
+      "Semgrep",
+    ],
+    link: { label: "Ver o case CryptoBridge", href: "/portfolio/31" },
+  },
 ];
 
 const principles = [
@@ -194,7 +217,7 @@ export default function StackPage() {
                 <span>visão de produto ponta a ponta</span>
               </div>
               <div>
-                <strong>6 frentes</strong>
+                <strong>7 frentes</strong>
                 <span>competências organizadas por responsabilidade</span>
               </div>
               <div>
@@ -226,6 +249,11 @@ export default function StackPage() {
                   <div className={styles.capabilitySummary}>
                     <h3>{capability.title}</h3>
                     <p>{capability.description}</p>
+                    {capability.link && (
+                      <Link href={capability.link.href} className={styles.textLink}>
+                        {capability.link.label} <PiArrowUpRightBold aria-hidden="true" />
+                      </Link>
+                    )}
                   </div>
 
                   <div className={styles.capabilityDetails}>

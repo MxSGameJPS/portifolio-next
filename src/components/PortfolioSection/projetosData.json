@@ -1,6 +1,78 @@
 {
   "portfolio": [
     {
+      "id": 31,
+      "name": "CryptoBridge",
+      "tag": "Open Source",
+      "category": "Segurança / Open source / Ferramentas para devs",
+      "image": "/Projetos/cryptobridge.png",
+      "importance": "1",
+      "deploy_link": "https://cryptobridge001.vercel.app/pt-br/",
+      "repo_link": "https://github.com/MxSGameJPS/cryptobridge",
+      "license": "Apache-2.0",
+      "release_status": "Research Preview no npm",
+      "extra_links": [
+        {
+          "label": "NPM / TOOLKIT",
+          "title": "cryptobridge-research",
+          "url": "https://www.npmjs.com/package/cryptobridge-research"
+        },
+        {
+          "label": "NPM / RUNTIME",
+          "title": "cryptobridge-runtime-research",
+          "url": "https://www.npmjs.com/package/cryptobridge-runtime-research"
+        },
+        {
+          "label": "OPENSSF BEST PRACTICES",
+          "title": "Ver avaliação pública",
+          "url": "https://www.bestpractices.dev/en/projects/18199/passing"
+        }
+      ],
+      "description": "Toolkit open source que encontra o uso de criptografia em projetos JavaScript e Node.js, avalia esse uso com políticas versionadas e prepara migrações para revisão humana. Foi criado para equipes que precisam saber quais algoritmos usam antes de trocá-los, inclusive na transição para a criptografia pós-quântica.",
+      "sections": [
+        {
+          "title": "O problema: inventário antes da migração",
+          "content": "Trocar um algoritmo não é o mesmo que migrar um sistema. Dependências, protocolos, chaves de origem desconhecida e quem já consome aqueles dados entram na conta. O CryptoBridge transforma essa incerteza em um processo de revisão documentado, em vez de uma substituição automática."
+        },
+        {
+          "title": "Descoberta e políticas (Discovery e Guardian)",
+          "content": "A análise estática localiza chamadas criptográficas e dependências no código sem executá-lo. O Guardian compara o resultado com uma política versionada e mantém visível o que não conseguiu resolver, para que uma dúvida não seja lida como aprovação."
+        },
+        {
+          "title": "Inventário em formato aberto (CBOM)",
+          "content": "O inventário criptográfico é exportado em CycloneDX 1.6, em JSON ou XML. Por ser um padrão aberto, o resultado pode ser lido por outras ferramentas e anexado a processos de revisão."
+        },
+        {
+          "title": "Migração com decisão humana",
+          "content": "O módulo de migração monta listas de trabalho ligadas às evidências encontradas. Ele não tem autoridade para substituir criptografia: a decisão e a execução continuam com a equipe."
+        },
+        {
+          "title": "Runtime independente e MCP local",
+          "content": "Um segundo pacote, sem dependências npm externas, oferece operações nativas de assinatura e de encapsulamento de chaves (KEM) no Node.js. Um servidor MCP local e opcional expõe relatórios somente leitura para assistentes de código, em pastas autorizadas pelo operador."
+        },
+        {
+          "title": "Engenharia aberta e verificável",
+          "content": "O código é público, com licença Apache-2.0, testes em Node.js 22 e 24, CI com análise de código e verificação da cadeia de dependências. O projeto registra os níveis Passing e Baseline 3 no programa de boas práticas da OpenSSF, por autoavaliação pública."
+        },
+        {
+          "title": "Estado atual e limites",
+          "content": "O CryptoBridge é um Research Preview e ainda não passou por auditoria profissional independente. A análise estática pode deixar passar operações ou pedir investigação manual, e um relatório sem alertas não prova que um sistema é seguro. Esses limites fazem parte da documentação do projeto."
+        }
+      ],
+      "tech_stack": [
+        "Linguagem: JavaScript (ESM) com declarações TypeScript",
+        "Plataforma: Node.js 22 e 24",
+        "Criptografia: Web Crypto e provedores nativos do Node.js",
+        "Inventário: CBOM em CycloneDX 1.6",
+        "Análise: parser do TypeScript",
+        "Integração: servidor MCP local",
+        "Interface: CLI",
+        "Distribuição: npm",
+        "Qualidade: GitHub Actions, CodeQL e Semgrep",
+        "Licença: Apache-2.0"
+      ]
+    },
+    {
       "id": 1,
       "name": "Smile Pet Shop - E-Commerce Completo",
       "tag": "Web",
