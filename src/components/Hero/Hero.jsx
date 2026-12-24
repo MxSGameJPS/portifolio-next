@@ -22,8 +22,8 @@ export default function Hero() {
           </h1>
 
           <p className={styles.subHeadline}>
-            Engenharia de software sob medida, de sites profissionais a sistemas e
-            aplicativos. Baseado em Dois Irmãos — RS, com atendimento em todo o Brasil.
+            Crio o site, a loja virtual ou o sistema que a sua empresa precisa, e você
+            fala direto comigo. Fico em Dois Irmãos (RS) e atendo todo o Brasil.
           </p>
 
           <div className={styles.ctaGroup}>

@@ -54,9 +54,8 @@ export default function Contact({ mode = "showcase" }) {
           <span className={styles.eyebrow}>VAMOS CONVERSAR</span>
           <h2 className={styles.headline}>Como posso te ajudar?</h2>
           <p className={styles.introText}>
-            Tem um projeto em mente ou precisa de ajuda para tirar uma ideia do
-            papel? Vamos conversar sobre como posso transformar sua visão em um
-            produto digital de alto impacto.
+            Me conte o que você precisa, mesmo que a ideia ainda não esteja clara.
+            Eu explico, sem termos difíceis, o que dá para fazer.
           </p>
 
           <div className={styles.contactList}>

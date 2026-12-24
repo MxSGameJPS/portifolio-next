@@ -46,12 +46,12 @@ export default function Solutions() {
         <header className={styles.header}>
           <span className={styles.eyebrow}>Como posso ajudar</span>
           <h2 className={styles.mainTitle}>
-            Do problema ao software<br />
-            <em>pronto para operar.</em>
+            Do problema à solução<br />
+            <em>pronta para usar.</em>
           </h2>
           <p className={styles.subtitle}>
-            Desenvolvo soluções digitais de ponta a ponta — da estratégia e
-            arquitetura ao deploy e evolução do produto.
+            Você me conta o que está atrapalhando o seu negócio. Eu planejo, crio,
+            coloco no ar e continuo melhorando com você.
           </p>
         </header>
 

@@ -56,8 +56,8 @@ export default function Companies() {
           <div className={styles.introAside}>
             <span className={styles.asideNumber}>06</span>
             <p>
-              Uma seleção entre produtos próprios e trabalhos desenvolvidos para
-              negócios reais — do raciocínio de produto à experiência e ao código.
+              Produtos meus e trabalhos para outros negócios, da primeira ideia
+              ao sistema pronto.
             </p>
           </div>
         </div>

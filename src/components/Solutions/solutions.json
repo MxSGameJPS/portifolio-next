@@ -1,132 +1,120 @@
 [
   {
-    "id": "products",
-    "number": "01",
-    "title": "Produtos & SaaS",
-    "summary": "Plataformas completas, MVPs e produtos digitais prontos para operar e crescer.",
-    "items": [
-      {
-        "name": "SaaS sob medida",
-        "title": "Produtos SaaS sob medida",
-        "quote": "Transforme uma ideia em um produto digital pronto para operar, vender e evoluir.",
-        "description": "Estruturo produtos SaaS de ponta a ponta, conectando estratégia, arquitetura, experiência do usuário, regras de negócio, integrações e deploy. O objetivo é entregar um produto utilizável de verdade, preparado para receber clientes, dados e novas funcionalidades.",
-        "features": [
-          "Arquitetura de produto e definição de MVP",
-          "Autenticação, permissões e áreas privadas",
-          "Pagamentos, assinaturas e integrações",
-          "Deploy, monitoramento e evolução contínua"
-        ]
-      },
-      {
-        "name": "MVP & validação",
-        "title": "MVP para validar uma oportunidade",
-        "quote": "Coloque a ideia na mão de usuários reais antes de investir na complexidade final.",
-        "description": "Desenvolvo MVPs com escopo controlado e foco no fluxo principal do negócio. A prioridade é validar proposta de valor, operação e experiência sem transformar a primeira versão em um projeto excessivamente caro ou demorado.",
-        "features": [
-          "Priorização do fluxo essencial",
-          "Protótipo funcional e interface responsiva",
-          "Arquitetura preparada para evolução",
-          "Métricas e pontos de validação"
-        ]
-      },
-      {
-        "name": "Sistemas de operação",
-        "title": "Sistemas internos e plataformas de operação",
-        "quote": "Quando planilhas e processos manuais começam a limitar o negócio, o software precisa assumir o trabalho.",
-        "description": "Crio sistemas para centralizar operações, usuários, atendimentos, documentos, métricas e fluxos internos. A solução é desenhada em torno do processo real da empresa, e não de um template genérico.",
-        "features": [
-          "Dashboards e painéis administrativos",
-          "Perfis, permissões e trilhas de auditoria",
-          "Fluxos personalizados de negócio",
-          "Relatórios, notificações e automações"
-        ]
-      }
-    ]
-  },
-  {
     "id": "web",
-    "number": "02",
-    "title": "Sistemas Web",
-    "summary": "Sites, portais, dashboards, e-commerce e experiências digitais de alta performance.",
+    "number": "01",
+    "title": "Sites e lojas virtuais",
+    "summary": "Para o cliente encontrar, confiar e comprar de você pela internet.",
     "items": [
       {
-        "name": "Sites profissionais",
-        "title": "Sites institucionais que posicionam e convertem",
-        "quote": "Seu site precisa explicar valor, transmitir confiança e conduzir o visitante para uma ação.",
-        "description": "Desenvolvo sites profissionais com atenção a posicionamento, responsividade, SEO técnico, performance e conversão. Cada projeto é construído para representar o negócio com clareza e funcionar bem em qualquer tela.",
+        "name": "Site para empresa",
+        "title": "Um site que apresenta bem a sua empresa",
+        "quote": "Quem visita precisa entender o que você faz, confiar e saber como chamar.",
+        "description": "Crio sites profissionais que explicam o seu trabalho com clareza, abrem rápido e funcionam bem em qualquer tela. Também preparo o site para o Google entender o que você oferece.",
         "features": [
-          "Design responsivo e experiência mobile-first",
-          "SEO técnico e estrutura semântica",
-          "Performance e Core Web Vitals",
-          "Integrações, formulários e analytics"
+          "Funciona bem no celular",
+          "Preparado para aparecer no Google",
+          "Páginas que abrem rápido",
+          "WhatsApp, formulários e relatório de visitas"
         ]
       },
       {
-        "name": "E-commerce",
-        "title": "E-commerce e operações de venda online",
-        "quote": "Uma loja digital precisa vender, integrar a operação e reduzir atrito do catálogo ao pagamento.",
-        "description": "Construo experiências de comércio eletrônico com catálogo, checkout, pagamentos e integrações operacionais. Quando necessário, conecto o front-end a ERP, estoque, logística, CRM e serviços externos.",
+        "name": "Loja virtual",
+        "title": "Loja virtual para vender pela internet",
+        "quote": "Do produto ao pagamento, comprar precisa ser fácil.",
+        "description": "Monto lojas com catálogo, carrinho e pagamento online. Quando necessário, ligo a loja ao seu controle de estoque, à entrega e aos outros sistemas que você já usa.",
         "features": [
-          "Catálogo, carrinho e checkout",
-          "Gateways de pagamento",
-          "Integração com ERP e estoque",
-          "Painel de pedidos e operação"
+          "Catálogo, carrinho e pagamento",
+          "Meios de pagamento integrados",
+          "Ligação com o seu estoque",
+          "Painel para cuidar dos pedidos"
         ]
       },
       {
-        "name": "Portais & dashboards",
-        "title": "Portais, áreas privadas e dashboards",
-        "quote": "Informação útil precisa estar organizada, acessível e pronta para gerar decisão.",
-        "description": "Desenvolvo portais de conteúdo, áreas autenticadas, painéis administrativos e dashboards para centralizar dados e operações em uma interface clara e segura.",
+        "name": "Área do cliente e painéis",
+        "title": "Área do cliente e painéis com seus números",
+        "quote": "Informação organizada ajuda a decidir melhor.",
+        "description": "Crio áreas com login, onde cada pessoa vê só o que deve, e painéis que juntam os dados do negócio em um lugar fácil de consultar.",
         "features": [
-          "Áreas autenticadas e controle de acesso",
-          "CMS e gestão de conteúdo",
+          "Login e controle de quem vê o quê",
+          "Você mesmo atualiza o conteúdo",
           "Indicadores, filtros e relatórios",
-          "Experiências responsivas e escaláveis"
+          "Funciona no computador e no celular"
         ]
       }
     ]
   },
   {
-    "id": "backend",
-    "number": "03",
-    "title": "APIs & Integrações",
-    "summary": "Backend, bancos de dados e integrações para fazer sistemas conversarem com segurança.",
+    "id": "products",
+    "number": "02",
+    "title": "Sistemas sob medida",
+    "summary": "Para trocar o papel e as planilhas por um sistema do jeito do seu negócio.",
     "items": [
       {
-        "name": "APIs & backend",
-        "title": "APIs e backend para aplicações reais",
-        "quote": "Uma boa interface depende de uma camada de dados previsível, segura e bem estruturada.",
-        "description": "Desenvolvo APIs e backends para aplicações web, mobile e integrações entre sistemas, com autenticação, regras de negócio, documentação e preocupação com segurança e manutenção.",
+        "name": "Sistema para a empresa",
+        "title": "Um sistema feito para a sua rotina",
+        "quote": "Quando a planilha não dá mais conta, o sistema assume o trabalho.",
+        "description": "Crio sistemas que reúnem atendimentos, documentos, usuários e números em um só lugar. Ele é desenhado em cima do jeito que a sua empresa trabalha, e não de um modelo pronto.",
         "features": [
-          "APIs REST e serviços Node.js",
-          "Autenticação e autorização",
-          "Documentação e versionamento",
-          "Validação, logs e tratamento de erros"
+          "Painel para administrar tudo",
+          "Permissões e registro de quem fez o quê",
+          "Etapas de trabalho do seu jeito",
+          "Relatórios, avisos e tarefas automáticas"
         ]
       },
       {
-        "name": "Banco de dados",
-        "title": "Modelagem e arquitetura de dados",
-        "quote": "Dados bem modelados reduzem complexidade hoje e evitam gargalos amanhã.",
-        "description": "Estruturo bancos relacionais e não relacionais de acordo com as regras do produto, priorizando integridade, consultas eficientes, segurança e facilidade de evolução.",
+        "name": "Primeira versão da ideia",
+        "title": "Comece pequeno e teste a sua ideia",
+        "quote": "Coloque a ideia na mão de pessoas reais antes de investir alto.",
+        "description": "Desenvolvo uma primeira versão só com o essencial. Assim você descobre se a ideia funciona sem transformar o começo em um projeto caro ou demorado.",
         "features": [
-          "PostgreSQL, Supabase e MongoDB",
-          "Modelagem de entidades e relacionamentos",
-          "Índices e otimização de consultas",
-          "Migrações, políticas e rotinas de backup"
+          "Foco no que é mais importante",
+          "Versão que já funciona de verdade",
+          "Pronta para crescer depois",
+          "Números para saber se está dando certo"
         ]
       },
       {
-        "name": "Integrações",
-        "title": "Integração entre sistemas e serviços externos",
-        "quote": "Quando ferramentas deixam de conversar, pessoas acabam fazendo o trabalho manualmente.",
-        "description": "Conecto aplicações a serviços de pagamento, ERPs, CRMs, autenticação, armazenamento, comunicação e outras APIs, criando fluxos confiáveis e reduzindo tarefas repetitivas.",
+        "name": "Sistema por assinatura (SaaS)",
+        "title": "Transforme a sua ideia em um sistema por assinatura",
+        "quote": "Um produto digital que você vende para muitos clientes.",
+        "description": "Crio plataformas completas para você vender por assinatura, com cadastro, pagamento e área do cliente. O objetivo é entregar algo pronto para receber clientes e ganhar novas funções.",
         "features": [
-          "Webhooks e eventos",
-          "Pagamentos e serviços financeiros",
-          "ERPs, CRMs e serviços externos",
-          "Sincronização e tratamento de falhas"
+          "Planejamento do que entra primeiro",
+          "Cadastro, login e áreas privadas",
+          "Pagamentos e assinaturas",
+          "Publicação, acompanhamento e melhorias"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "number": "03",
+    "title": "Automação e inteligência artificial",
+    "summary": "Para o computador fazer o trabalho repetitivo.",
+    "items": [
+      {
+        "name": "Tarefas automáticas",
+        "title": "Tarefas que se fazem sozinhas",
+        "quote": "Se é repetitivo e toma horas da equipe, dá para automatizar.",
+        "description": "Crio rotinas que copiam dados, enviam avisos, geram documentos e atualizam sistemas com menos trabalho manual.",
+        "features": [
+          "Tarefas com hora marcada",
+          "Dados passando de um sistema para outro",
+          "Documentos gerados automaticamente",
+          "Aviso quando algo dá errado"
+        ]
+      },
+      {
+        "name": "Inteligência artificial",
+        "title": "Inteligência artificial no seu sistema",
+        "quote": "A IA vale a pena quando resolve uma tarefa de verdade.",
+        "description": "Coloco inteligência artificial dentro do seu sistema para conversar com clientes, resumir documentos, organizar informações ou ajudar em decisões.",
+        "features": [
+          "Conversa com clientes",
+          "Leitura e resumo de documentos",
+          "Respostas com as informações do seu negócio",
+          "Controle de uso e plano B se a IA falhar"
         ]
       }
     ]
@@ -134,63 +122,75 @@
   {
     "id": "mobile",
     "number": "04",
-    "title": "Aplicativos Mobile",
-    "summary": "Apps Android e iOS integrados ao seu produto, operação e infraestrutura.",
+    "title": "Aplicativos de celular",
+    "summary": "Para o seu negócio ficar na mão do cliente.",
     "items": [
       {
-        "name": "Apps Android & iOS",
-        "title": "Aplicativos para Android e iOS",
-        "quote": "Leve o produto para o dispositivo que o cliente já usa durante todo o dia.",
-        "description": "Desenvolvo aplicativos móveis com foco em experiência, integração com backend e comportamento consistente entre plataformas. A arquitetura pode compartilhar código sem perder a experiência esperada em Android e iOS.",
+        "name": "Aplicativo Android e iPhone",
+        "title": "Aplicativo para Android e iPhone",
+        "quote": "Esteja no aparelho que o cliente usa o dia inteiro.",
+        "description": "Desenvolvo aplicativos que funcionam nos dois tipos de celular e conversam com o seu sistema.",
         "features": [
-          "React Native e Expo",
-          "Autenticação e dados em tempo real",
-          "Câmera, localização e recursos do dispositivo",
-          "Build e distribuição para lojas"
+          "Android e iPhone no mesmo projeto",
+          "Login e dados sempre atualizados",
+          "Câmera, localização e outros recursos",
+          "Preparação e envio para as lojas"
         ]
       },
       {
-        "name": "PWA & experiência mobile",
-        "title": "PWA e experiências web instaláveis",
-        "quote": "Nem todo produto precisa começar pelas lojas de aplicativos para entregar uma experiência mobile forte.",
-        "description": "Quando faz sentido para o negócio, estruturo aplicações web progressivas que funcionam bem no celular, podem ser instaladas e reutilizam a mesma base do produto web.",
+        "name": "Site que vira aplicativo",
+        "title": "Um site que se instala como aplicativo",
+        "quote": "Nem sempre é preciso começar pelas lojas de aplicativos.",
+        "description": "Quando faz sentido, crio um site que funciona bem no celular e pode ser instalado na tela inicial, aproveitando o mesmo projeto.",
         "features": [
-          "Interface mobile-first",
-          "Instalação como aplicativo",
-          "Cache e estratégias offline quando aplicável",
-          "Integração com notificações e recursos web"
+          "Pensado primeiro para o celular",
+          "Ícone na tela inicial",
+          "Pode funcionar sem internet, quando aplicável",
+          "Avisos no celular"
         ]
       }
     ]
   },
   {
-    "id": "ai",
+    "id": "backend",
     "number": "05",
-    "title": "IA & Automação",
-    "summary": "IA aplicada a fluxos reais para reduzir trabalho manual e ampliar a capacidade da operação.",
+    "title": "Integrações e dados",
+    "summary": "Para os seus sistemas conversarem e os dados ficarem seguros.",
     "items": [
       {
-        "name": "IA aplicada ao produto",
-        "title": "Inteligência Artificial integrada ao seu software",
-        "quote": "IA gera valor quando está conectada a uma tarefa real, aos dados certos e a uma experiência bem desenhada.",
-        "description": "Integro modelos de IA a produtos e sistemas para gerar conteúdo, apoiar decisões, classificar informações, resumir documentos, conversar com usuários ou automatizar etapas específicas da operação.",
+        "name": "Ligar sistemas",
+        "title": "Ligação entre os sistemas que você já usa",
+        "quote": "Quando os sistemas não conversam, alguém acaba digitando tudo duas vezes.",
+        "description": "Conecto pagamento, estoque, cadastro de clientes e outros serviços para a informação passar de um para o outro sem trabalho repetido.",
         "features": [
-          "Integração com modelos de linguagem",
-          "Prompts, contexto e fluxos estruturados",
-          "Processamento de texto e documentos",
-          "Controles de uso, fallback e observabilidade"
+          "Atualização automática entre sistemas",
+          "Pagamentos e serviços financeiros",
+          "Estoque e cadastro de clientes",
+          "Tratamento de falhas"
         ]
       },
       {
-        "name": "Automação de processos",
-        "title": "Automação de tarefas e fluxos operacionais",
-        "quote": "Se uma tarefa é repetitiva, previsível e consome horas da equipe, ela é candidata a automação.",
-        "description": "Crio rotinas e integrações para mover dados, disparar ações, gerar documentos, atualizar sistemas e executar tarefas recorrentes com menos intervenção manual.",
+        "name": "Banco de dados",
+        "title": "Dados organizados e protegidos",
+        "quote": "Dados bem organizados hoje evitam dor de cabeça amanhã.",
+        "description": "Organizo onde e como as informações do seu negócio são guardadas, com segurança, consulta rápida e espaço para crescer.",
         "features": [
-          "Jobs e tarefas agendadas",
-          "Integração entre APIs e bancos de dados",
-          "Geração e processamento de documentos",
-          "Monitoramento e tratamento de exceções"
+          "Informações sem repetição",
+          "Consultas rápidas",
+          "Controle de acesso",
+          "Rotina de cópias de segurança"
+        ]
+      },
+      {
+        "name": "APIs para equipes técnicas",
+        "title": "APIs e backend para outras equipes",
+        "quote": "A parte que ninguém vê, mas que faz tudo funcionar.",
+        "description": "Para empresas e equipes que já têm tecnologia: desenvolvo APIs e backends para sites, aplicativos e integrações, com documentação e segurança.",
+        "features": [
+          "APIs REST com Node.js",
+          "Autenticação e autorização",
+          "Documentação e versionamento",
+          "Validação, logs e tratamento de erros"
         ]
       }
     ]
