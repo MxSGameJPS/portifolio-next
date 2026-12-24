@@ -3,18 +3,49 @@ import Link from "next/link";
 import styles from "./portfolioSection.module.css";
 import SpiralGallery from "../SpiralGallery/SpiralGallery";
 
-const FEATURED_SUMMARIES = new Map([
-  [7, "Plataforma que conecta clientes e advogados com apoio de IA generativa."],
-  [31, "Toolkit open source que encontra o uso de criptografia no código e prepara migrações para revisão."],
-  [27, "Aplicativo que reúne turismo, comércio e eventos de várias cidades."],
-  [26, "Site de marca da Rota Viva, com identidade Dia/Noite e animações em GSAP."],
-  [24, "API multi-tenant para consulta e acompanhamento de processos públicos."],
-  [5, "Aplicativo que transforma registros de atividades e metas de saúde em dados visuais."],
+// Projetos da galeria da home, na ordem em que aparecem. Os demais ficam em /portfolio.
+const FEATURED_PROJECTS = new Map([
+  [28, {
+    name: "Confeitaria Renascer",
+    category: "Padaria e confeitaria",
+    summary: "Cardápio, pedidos, mesas e caixa da padaria em um só sistema.",
+  }],
+  [30, {
+    name: "Comanda",
+    category: "Restaurante",
+    summary: "O cliente pede pelo QR Code e o pedido chega à cozinha, à copa e ao caixa.",
+  }],
+  [29, {
+    name: "Rudiscar",
+    category: "Revenda de carros",
+    summary: "Site para mostrar o estoque de carros, com painel para manter os anúncios em dia.",
+  }],
+  [1, {
+    name: "Smile Pet Shop",
+    category: "Loja virtual",
+    summary: "Loja virtual de pet shop para varejo e atacado, com painel de gestão.",
+  }],
+  [8, {
+    name: "QFarma Digital",
+    category: "Farmácia",
+    summary: "Site de farmácia com informações sobre vacinas, horários e serviços.",
+  }],
+  [27, {
+    name: "Rota Viva",
+    category: "Aplicativo de turismo e comércio",
+    summary: "Aplicativo que reúne turismo, comércio e eventos de várias cidades.",
+  }],
+  [7, {
+    name: "SocialJurídico",
+    category: "Serviços jurídicos",
+    summary: "Plataforma que conecta clientes e advogados com apoio de inteligência artificial.",
+  }],
+  [31, {
+    name: "CryptoBridge",
+    category: "Segurança para equipes técnicas",
+    summary: "Ferramenta aberta que encontra o uso de criptografia em código e prepara a troca para revisão.",
+  }],
 ]);
-
-const HOME_CATEGORIES = new Set(["Web", "Mobile", "API - BackEnd", "Api - BackEnd", "Open Source"]);
-const FEATURED_ORDER = new Map([...FEATURED_SUMMARIES.keys()].map((id, index) => [id, index]));
-const showcaseRank = (project) => FEATURED_ORDER.get(project.id) ?? FEATURED_ORDER.size;
 
 const TECH_KEYWORDS = [
   "Next.js",
@@ -50,14 +81,12 @@ function pickTech(stack = []) {
 }
 
 export default function PortfolioSection() {
-  const projects = data.portfolio
-    .filter((project) => project.importance === "1" && HOME_CATEGORIES.has(project.tag))
-    .sort((a, b) => showcaseRank(a) - showcaseRank(b))
+  const projects = [...FEATURED_PROJECTS.keys()]
+    .map((id) => data.portfolio.find((project) => project.id === id))
+    .filter(Boolean)
     .map((project) => ({
       id: project.id,
-      name: project.name,
-      category: project.category,
-      summary: FEATURED_SUMMARIES.get(project.id),
+      ...FEATURED_PROJECTS.get(project.id),
       cover: project.image,
       tech: pickTech(project.tech_stack),
       href: `/portfolio/${project.id}`,
@@ -67,15 +96,15 @@ export default function PortfolioSection() {
     <section className={styles.section} id="portfolio">
       <div className={styles.headingWrap}>
         <span className={styles.eyebrow}>Projetos selecionados</span>
-        <h2 className={styles.title}>Software que saiu do código e virou produto.</h2>
+        <h2 className={styles.title}>Projetos feitos para o dia a dia de cada negócio.</h2>
         <p className={styles.description}>
-          Explore {projects.length} projetos de SaaS, aplicativos, sistemas web, APIs e open source.
+          Veja {projects.length} exemplos: padaria, restaurante, revenda de carros, pet shop, farmácia e mais.
         </p>
         <a className={styles.skipGallery} href="#todos-os-projetos">Pular galeria ↓</a>
       </div>
-      <SpiralGallery items={projects} title="Projetos selecionados" action="Ver estudo de caso" />
+      <SpiralGallery items={projects} title="Projetos selecionados" action="Ver como foi feito" />
       <Link id="todos-os-projetos" prefetch={false} href="/portfolio" className={styles.ctaButton}>
-        Ver todos os projetos <span aria-hidden="true">→</span>
+        Ver todos os {data.portfolio.length} projetos <span aria-hidden="true">→</span>
       </Link>
     </section>
   );

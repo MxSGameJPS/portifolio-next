@@ -27,7 +27,7 @@ export default function LocalPresence() {
         <div className={styles.heading}>
           <p className={styles.eyebrow}>DOIS IRMÃOS · VALE DOS SINOS · BRASIL</p>
           <h2 id="local-presence-title">
-            Engenharia de software perto de quem está na região — e disponível para todo o Brasil.
+            Perto de quem é da região e disponível para todo o Brasil.
           </h2>
         </div>
 
@@ -37,13 +37,13 @@ export default function LocalPresence() {
               Trabalho a partir de Dois Irmãos, no Rio Grande do Sul, desenvolvendo
               sites profissionais, sistemas empresariais, lojas virtuais e aplicativos.
               Atendo negócios locais do Vale dos Sinos e projetos de qualquer região
-              do Brasil com acompanhamento remoto do briefing ao lançamento.
+              do Brasil, a distância, da primeira conversa ao lançamento.
             </p>
             <p>
               Para empresas próximas, a vantagem é ter um profissional da região
               responsável diretamente pelo projeto. Para clientes de outras cidades,
-              o processo continua simples: reuniões online, acompanhamento contínuo e
-              entrega completa em produção.
+              o processo continua simples: reuniões online, acompanhamento em cada
+              etapa e entrega com tudo no ar, funcionando.
             </p>
           </div>
 

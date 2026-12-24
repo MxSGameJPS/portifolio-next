@@ -17,7 +17,7 @@ export default function FloatingWhatsApp() {
     >
       <span className={styles.pulse} aria-hidden="true" />
       <PiWhatsappLogoBold className={styles.icon} />
-      <span className={styles.label}>Fale conosco</span>
+      <span className={styles.label}>Fale comigo</span>
     </TrackedAnchor>
   );
 }
