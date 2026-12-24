@@ -45,6 +45,7 @@ Contato: WhatsApp, e-mail ou reunião por vídeo pela página de contato.
 - [Social Jurídico](https://www.saulopavanello.com.br/portfolio/7): Plataforma LegalTech que conecta clientes e advogados com IA generativa, com foco em LGPD e escalabilidade.
 - [API Social Jurídico](https://www.saulopavanello.com.br/portfolio/24): API processual que integra DataJud e DJEN (CNJ) para consulta pública de processos por OAB e CPF/CNPJ.
 - [Validação OAB (KYC Jurídico)](https://www.saulopavanello.com.br/portfolio/25): Verificação automática de identidade e registro na OAB que substitui um fluxo manual de cerca de 5 dias.
+- [CryptoBridge](https://www.saulopavanello.com.br/portfolio/31): Toolkit open source (Research Preview) que descobre e inventaria o uso de criptografia em projetos JavaScript e Node.js.
 - [Confeitaria Renascer — Delivery, ERP e PDV](https://www.saulopavanello.com.br/portfolio/28): Delivery, cardápio digital, comandas, mesas e caixa integrados para padaria e confeitaria.
 - [Comanda — Gestão de Restaurantes](https://www.saulopavanello.com.br/portfolio/30): Comandas digitais por QR Code conectando cliente, garçom, cozinha, copa e caixa.
 - [Rudiscar — Revenda de Veículos](https://www.saulopavanello.com.br/portfolio/29): Vitrine de seminovos com painel administrativo de estoque.

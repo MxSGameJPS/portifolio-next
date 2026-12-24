@@ -469,6 +469,13 @@
   transform: translate(3px, -3px);
 }
 
+/* Com 5 links, o último ocupa o espaço que sobraria na grade de 3 colunas. */
+@media (min-width: 961px) {
+  .deliveryLink:first-child:nth-last-child(5) ~ .deliveryLink:last-child {
+    grid-column: span 2;
+  }
+}
+
 .nextCaseSection {
   padding: clamp(5.5rem, 9vw, 9rem) 0 clamp(4.5rem, 7vw, 7rem);
 }

@@ -6,12 +6,12 @@ export const metadata = {
     absolute: "Portfólio | Saulo Pavanello — Software Engineer",
   },
   description:
-    "Cases e produtos desenvolvidos por Saulo Pavanello: SaaS, sistemas web, aplicativos mobile, APIs e integrações construídos da arquitetura ao deploy.",
+    "Cases e produtos desenvolvidos por Saulo Pavanello: SaaS, sistemas web, aplicativos mobile, APIs, integrações e open source construídos da arquitetura ao deploy.",
   alternates: { canonical: "/portfolio" },
   openGraph: {
     title: "Portfólio | Saulo Pavanello — Software Engineer",
     description:
-      "Software que saiu do briefing e entrou em operação. Explore cases de SaaS, sistemas, mobile e APIs.",
+      "Software que saiu do briefing e entrou em operação. Explore cases de SaaS, sistemas, mobile, APIs e open source.",
     url: PAGE,
     images: ["/ogimage.png"],
   },
@@ -19,7 +19,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Portfólio | Saulo Pavanello — Software Engineer",
     description:
-      "Cases de SaaS, sistemas web, aplicativos mobile e APIs construídos da ideia à produção.",
+      "Cases de SaaS, sistemas web, aplicativos mobile, APIs e open source construídos da ideia à produção.",
     images: ["/ogimage.png"],
   },
 };

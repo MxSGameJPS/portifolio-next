@@ -28,9 +28,10 @@ const TECH_KEYWORDS = [
   "Firebase",
   "TypeScript",
   "Expo",
+  "CycloneDX",
 ];
 
-const FILTERS = ["Todos", "SaaS", "Web", "Mobile", "APIs"];
+const FILTERS = ["Todos", "SaaS", "Web", "Mobile", "APIs", "Open source"];
 
 function pickTech(stack = [], limit = 3) {
   const joined = stack.join(" ");
@@ -44,6 +45,7 @@ function pickTech(stack = [], limit = 3) {
 function getProjectGroup(project) {
   if (project.tag === "Mobile") return "Mobile";
   if (project.tag === "API - BackEnd") return "APIs";
+  if (project.tag === "Open Source") return "Open source";
   if ((project.category || "").toLowerCase().includes("saas")) return "SaaS";
   return "Web";
 }
@@ -111,7 +113,7 @@ export default function PortfolioPage() {
                 <span>sites e sistemas criados</span>
               </div>
               <div>
-                <strong>Web · SaaS · Mobile · APIs</strong>
+                <strong>Web · SaaS · Mobile · APIs · Open source</strong>
                 <span>produtos em diferentes frentes</span>
               </div>
               <div>

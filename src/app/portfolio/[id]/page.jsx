@@ -36,6 +36,7 @@ function splitTech(tech) {
 function getProjectType(project) {
   if (project.tag === "Mobile") return "Aplicativo mobile";
   if (project.tag === "API - BackEnd") return "API & Backend";
+  if (project.tag === "Open Source") return "Ferramenta open source";
   if ((project.category || "").toLowerCase().includes("saas")) {
     return "SaaS / Produto digital";
   }
@@ -102,9 +103,11 @@ export default async function ProjectDetailsPage({ params }) {
   const nextProjectName = getProjectName(nextProject);
   const pageUrl = `${SITE}/portfolio/${project.id}`;
 
+  const isOpenSource = project.tag === "Open Source";
+
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
+    "@type": isOpenSource ? "SoftwareSourceCode" : "CreativeWork",
     "@id": `${pageUrl}/#case`,
     url: pageUrl,
     name: projectName,
@@ -112,6 +115,12 @@ export default async function ProjectDetailsPage({ params }) {
     image: project.image ? `${SITE}${project.image}` : `${SITE}/ogimage.png`,
     creator: { "@id": `${SITE}/#person` },
     genre: project.category,
+    ...(isOpenSource && {
+      codeRepository: project.repo_link,
+      programmingLanguage: "JavaScript",
+      runtimePlatform: "Node.js",
+      license: "https://www.apache.org/licenses/LICENSE-2.0",
+    }),
   };
 
   return (
@@ -213,11 +222,20 @@ export default async function ProjectDetailsPage({ params }) {
                 </div>
                 <div>
                   <span>Entrega</span>
-                  <strong>{project.deploy_link ? "Projeto publicado" : "Case documentado"}</strong>
+                  <strong>
+                    {project.release_status ??
+                      (project.deploy_link ? "Projeto publicado" : "Case documentado")}
+                  </strong>
                 </div>
                 <div>
                   <span>Código</span>
-                  <strong>{project.repo_link ? "Repositório disponível" : "Código privado"}</strong>
+                  <strong>
+                    {project.repo_link && project.license
+                      ? `Open source · ${project.license}`
+                      : project.repo_link
+                        ? "Repositório disponível"
+                        : "Código privado"}
+                  </strong>
                 </div>
               </div>
             </div>
@@ -345,6 +363,20 @@ export default async function ProjectDetailsPage({ params }) {
                     <PiArrowUpRightBold aria-hidden="true" />
                   </a>
                 )}
+
+                {project.extra_links?.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.deliveryLink}
+                  >
+                    <span>{link.label}</span>
+                    <strong>{link.title}</strong>
+                    <PiArrowUpRightBold aria-hidden="true" />
+                  </a>
+                ))}
               </div>
             </div>
           </div>

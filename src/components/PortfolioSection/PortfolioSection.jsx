@@ -5,13 +5,14 @@ import SpiralGallery from "../SpiralGallery/SpiralGallery";
 
 const FEATURED_SUMMARIES = new Map([
   [7, "Plataforma que conecta clientes e advogados com apoio de IA generativa."],
+  [31, "Toolkit open source que encontra o uso de criptografia no código e prepara migrações para revisão."],
   [27, "Aplicativo que reúne turismo, comércio e eventos de várias cidades."],
   [26, "Site de marca da Rota Viva, com identidade Dia/Noite e animações em GSAP."],
   [24, "API multi-tenant para consulta e acompanhamento de processos públicos."],
   [5, "Aplicativo que transforma registros de atividades e metas de saúde em dados visuais."],
 ]);
 
-const HOME_CATEGORIES = new Set(["Web", "Mobile", "API - BackEnd", "Api - BackEnd"]);
+const HOME_CATEGORIES = new Set(["Web", "Mobile", "API - BackEnd", "Api - BackEnd", "Open Source"]);
 const FEATURED_ORDER = new Map([...FEATURED_SUMMARIES.keys()].map((id, index) => [id, index]));
 const showcaseRank = (project) => FEATURED_ORDER.get(project.id) ?? FEATURED_ORDER.size;
 
@@ -36,6 +37,7 @@ const TECH_KEYWORDS = [
   "Prisma",
   "TypeScript",
   "Redis",
+  "CycloneDX",
 ];
 
 function pickTech(stack = []) {
@@ -67,7 +69,7 @@ export default function PortfolioSection() {
         <span className={styles.eyebrow}>Projetos selecionados</span>
         <h2 className={styles.title}>Software que saiu do código e virou produto.</h2>
         <p className={styles.description}>
-          Explore {projects.length} projetos de SaaS, aplicativos, sistemas web e APIs.
+          Explore {projects.length} projetos de SaaS, aplicativos, sistemas web, APIs e open source.
         </p>
         <a className={styles.skipGallery} href="#todos-os-projetos">Pular galeria ↓</a>
       </div>
