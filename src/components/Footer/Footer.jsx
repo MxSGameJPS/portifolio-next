@@ -87,7 +87,7 @@ export default function Footer() {
           <div className={styles.brandColumn}>
             <Link prefetch={false} href="/" className={styles.logoLink} aria-label="Saulo Pavanello - início">
               <Image
-                src="/Logo/logohorizontal.png"
+                src="/Logo/logohorizontal-claro.png"
                 alt="Saulo Pavanello"
                 width={260}
                 height={110}

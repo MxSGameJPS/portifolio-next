@@ -270,12 +270,15 @@ export default function RootLayout({ children }) {
   };
 
   return (
-    <html lang="pt-BR">
+    <html
+      lang="pt-BR"
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
       <head>
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-17926381242"
           strategy="lazyOnload"
