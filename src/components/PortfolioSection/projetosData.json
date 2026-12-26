@@ -7,7 +7,7 @@
       "category": "Segurança / Open source / Ferramentas para devs",
       "image": "/Projetos/cryptobridge.png",
       "importance": "1",
-      "deploy_link": "https://cryptobridge001.vercel.app/pt-br/",
+      "deploy_link": "https://cryptobridge.software/pt-br/",
       "repo_link": "https://github.com/MxSGameJPS/cryptobridge",
       "license": "Apache-2.0",
       "release_status": "Research Preview no npm",
