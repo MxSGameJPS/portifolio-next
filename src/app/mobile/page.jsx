@@ -117,10 +117,10 @@ export default function MobilePage() {
       methodSteps={methodSteps}
       technologies={["React Native", "Expo", "Expo Router", "TypeScript", "EAS Build", "Firebase", "AsyncStorage", "Expo Notifications", "APIs REST"]}
       relatedCase={{
-        name: "Fogão do Meu Coração",
-        category: "Mobile · iOS & Android",
-        image: "/Projetos/FDMCAPP.png",
-        href: "/portfolio/4",
+        name: "Vida Leve",
+        category: "Mobile · Android · Saúde",
+        image: "/Projetos/vidaleve.png",
+        href: "/portfolio/5",
       }}
       faqHeading="O que normalmente surge antes de colocar um aplicativo nas lojas."
       faqItems={faqItems}
