@@ -14,6 +14,7 @@ const cities = [
 
 const services = [
   { label: "Criação de Sites", href: "/criacao-de-sites" },
+  { label: "Sites em Dois Irmãos", href: "/criacao-de-sites-dois-irmaos" },
   { label: "Landing Pages", href: "/landing-pages" },
   { label: "Sistemas Empresariais", href: "/web-apps" },
   { label: "Lojas Virtuais", href: "/ecommerce" },

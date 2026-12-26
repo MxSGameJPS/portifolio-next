@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/previas",
     "/sobre",
     "/criacao-de-sites",
+    "/criacao-de-sites-dois-irmaos",
     "/web-apps",
     "/landing-pages",
     "/ecommerce",

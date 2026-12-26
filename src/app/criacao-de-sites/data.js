@@ -1,7 +1,7 @@
 export const meta = {
   title: "Criação de Sites Profissionais",
   description:
-    "Criação de sites profissionais, institucionais e empresariais com SEO técnico, painel de atualização, WhatsApp, hospedagem e suporte. Baseado em Dois Irmãos — RS, com atendimento em todo o Brasil.",
+    "Criação de sites profissionais com SEO técnico, WhatsApp, painel de atualização e suporte. De Dois Irmãos (RS) para empresas de todo o Brasil.",
   path: "/criacao-de-sites",
   image: "/ogimage.png",
   serviceType: "Website Development",

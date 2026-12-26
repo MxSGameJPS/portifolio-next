@@ -7,6 +7,7 @@ import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
+import FloatingWhatsApp from "../../components/FloatingWhatsApp/FloatingWhatsApp";
 import projetosData from "../../components/PortfolioSection/projetosData.json";
 import styles from "./page.module.css";
 import fixStyles from "./portfolio-fixes.module.css";
@@ -304,6 +305,7 @@ export default function PortfolioPage() {
       </main>
 
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }

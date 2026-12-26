@@ -9,6 +9,8 @@ import {
 } from "react-icons/pi";
 import Header from "../../../components/Header/Header";
 import Footer from "../../../components/Footer/Footer";
+import FloatingWhatsApp from "../../../components/FloatingWhatsApp/FloatingWhatsApp";
+import { breadcrumbJsonLd } from "../../_services/schema";
 import projetosData from "../../../components/PortfolioSection/projetosData.json";
 import styles from "./page.module.css";
 
@@ -17,6 +19,11 @@ const SITE = "https://www.saulopavanello.com.br";
 function getProjectName(project) {
   if (project.name === "SocialJurídico") return "Social Jurídico";
   return project.name;
+}
+
+function summarize(text, max = 155) {
+  if (text.length <= max) return text;
+  return `${text.slice(0, max - 1).replace(/[\s,;:—-]+\S*$/, "")}…`;
 }
 
 function getProjectById(id) {
@@ -59,7 +66,7 @@ export async function generateMetadata({ params }) {
   }
 
   const projectName = getProjectName(project);
-  const description = project.description.slice(0, 155);
+  const description = summarize(project.description);
   const image = project.image ? `${SITE}${project.image}` : `${SITE}/ogimage.png`;
   const pageUrl = `${SITE}/portfolio/${project.id}`;
 
@@ -105,8 +112,7 @@ export default async function ProjectDetailsPage({ params }) {
 
   const isOpenSource = project.tag === "Open Source";
 
-  const jsonLd = {
-    "@context": "https://schema.org",
+  const caseJsonLd = {
     "@type": isOpenSource ? "SoftwareSourceCode" : "CreativeWork",
     "@id": `${pageUrl}/#case`,
     url: pageUrl,
@@ -121,6 +127,17 @@ export default async function ProjectDetailsPage({ params }) {
       runtimePlatform: "Node.js",
       license: "https://www.apache.org/licenses/LICENSE-2.0",
     }),
+  };
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      caseJsonLd,
+      breadcrumbJsonLd(pageUrl, [
+        { name: "Portfólio", url: `${SITE}/portfolio` },
+        { name: projectName, url: pageUrl },
+      ]),
+    ],
   };
 
   return (
@@ -402,6 +419,7 @@ export default async function ProjectDetailsPage({ params }) {
       </main>
 
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }

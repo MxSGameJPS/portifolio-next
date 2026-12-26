@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import LinkTracking from "../components/Analytics/LinkTracking";
 
 const SITE = "https://www.saulopavanello.com.br";
 
@@ -17,14 +18,14 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL(SITE),
   title: {
-    default: "Criação de Sites, Sistemas e Aplicativos | Saulo Pavanello",
+    default: "Criação de Sites e Sistemas em Dois Irmãos | Saulo Pavanello",
     template: "%s | Saulo Pavanello",
   },
   alternates: {
     canonical: "/",
   },
   description:
-    "Criação de sites profissionais, sistemas empresariais, lojas virtuais e aplicativos sob medida. Engenheiro de Software em Dois Irmãos (RS), com atendimento para todo o Brasil.",
+    "Sites, sistemas, lojas virtuais e aplicativos sob medida, direto com quem desenvolve. Saulo Pavanello, em Dois Irmãos (RS), atende a região e todo o Brasil.",
   applicationName: "Saulo Pavanello",
   category: "technology",
   keywords: [
@@ -77,7 +78,7 @@ export const metadata = {
     type: "website",
     locale: "pt_BR",
     url: SITE,
-    title: "Criação de Sites, Sistemas e Aplicativos | Saulo Pavanello",
+    title: "Criação de Sites e Sistemas em Dois Irmãos | Saulo Pavanello",
     description:
       "Sites, sistemas, lojas virtuais e aplicativos sob medida para empresas. Baseado em Dois Irmãos (RS), com atendimento em todo o Brasil.",
     siteName: "Saulo Pavanello",
@@ -93,7 +94,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Criação de Sites, Sistemas e Aplicativos | Saulo Pavanello",
+    title: "Criação de Sites e Sistemas em Dois Irmãos | Saulo Pavanello",
     description:
       "Criação de sites, sistemas empresariais, lojas virtuais e aplicativos. Atendimento em Dois Irmãos, região e todo o Brasil.",
     images: ["/ogimage.png"],
@@ -111,8 +112,9 @@ export const viewport = {
 export default function RootLayout({ children }) {
   const sameAs = [
     "https://github.com/MxSGameJPS",
-    "https://www.linkedin.com/in/saulo-pavanello/",
+    "https://www.linkedin.com/in/saulopavanello/",
     "https://www.instagram.com/saulopavanello.tech/",
+    "https://www.youtube.com/@saulopavanello",
   ];
 
   const baseCity = {
@@ -157,7 +159,7 @@ export default function RootLayout({ children }) {
           "Artificial Intelligence",
           "SEO",
         ],
-        image: `${SITE}/ogimage.png`,
+        image: `${SITE}/Sobre/saulo_profile.png`,
         description:
           "Software Engineer focado em SaaS, sistemas web, aplicativos, APIs e produtos digitais de alta performance.",
         homeLocation: baseCity,
@@ -179,6 +181,14 @@ export default function RootLayout({ children }) {
         description:
           "Criação de sites, sistemas empresariais, lojas virtuais, aplicativos mobile, APIs e produtos digitais sob medida.",
         founder: { "@id": `${SITE}/#person` },
+        email: "contato@saulopavanello.com.br",
+        telephone: "+55 51 99339-2983",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Dois Irmãos",
+          addressRegion: "RS",
+          addressCountry: "BR",
+        },
         priceRange: "$$",
         sameAs,
         areaServed: [...servedCities, { "@type": "Country", name: "Brasil" }],
@@ -296,6 +306,7 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <LinkTracking />
         {children}
       </body>
     </html>
