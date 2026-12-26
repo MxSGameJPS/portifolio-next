@@ -57,10 +57,10 @@ export default function BackendPage() {
       methodSteps={methodSteps}
       technologies={["Node.js", "Next.js", "Fastify", "Express", "PostgreSQL", "Supabase", "JWT", "Webhooks", "REST APIs", "Docker", "Vercel"]}
       relatedCase={{
-        name: "FDMC API",
-        category: "Backend · API · Arquitetura",
-        image: "/Projetos/FDMCapi.png",
-        href: "/portfolio/3",
+        name: "API Social Jurídico",
+        category: "Backend · API · LegalTech",
+        image: "/Projetos/apisocialjuridico.png",
+        href: "/portfolio/24",
       }}
       faqHeading="Questões importantes antes de definir um backend ou uma API."
       faqItems={faqItems}
