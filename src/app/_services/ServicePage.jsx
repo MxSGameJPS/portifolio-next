@@ -4,6 +4,7 @@ import { PiArrowUpRightBold } from "react-icons/pi";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
 import Contact from "../../components/Contact/Contact";
+import FloatingWhatsApp from "../../components/FloatingWhatsApp/FloatingWhatsApp";
 import styles from "./service.module.css";
 
 export default function ServicePage({
@@ -304,6 +305,7 @@ export default function ServicePage({
       </main>
 
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 }

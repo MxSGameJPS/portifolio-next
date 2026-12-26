@@ -3,7 +3,8 @@
 > Saulo Pavanello é Engenheiro de Software baseado em Dois Irmãos (RS, Vale dos Sinos, Brasil). Desenvolve sob medida sites profissionais, sistemas empresariais e SaaS, lojas virtuais, aplicativos Android e iOS, APIs, integrações e automações com IA. Atende diretamente, sem intermediários, empresas da região (Dois Irmãos, Ivoti, Novo Hamburgo, Estância Velha, Sapiranga, Campo Bom, São Leopoldo) e clientes de todo o Brasil de forma remota, do briefing ao deploy em produção.
 
 Principais tecnologias: React, Next.js, Node.js, TypeScript, React Native/Expo, Supabase, PostgreSQL, Tailwind, Stripe.
-Contato: WhatsApp, e-mail ou reunião por vídeo pela página de contato.
+Contato: WhatsApp +55 51 99339-2983 ou contato@saulopavanello.com.br.
+Perfis oficiais: [LinkedIn](https://www.linkedin.com/in/saulopavanello/), [GitHub](https://github.com/MxSGameJPS), [Instagram](https://www.instagram.com/saulopavanello.tech/), [npm do CryptoBridge](https://www.npmjs.com/package/cryptobridge-research).
 
 ## Sobre
 
@@ -14,6 +15,7 @@ Contato: WhatsApp, e-mail ou reunião por vídeo pela página de contato.
 ## Serviços — Web
 
 - [Criação de Sites Profissionais](https://www.saulopavanello.com.br/criacao-de-sites): Sites institucionais e empresariais com SEO técnico, painel de atualização, WhatsApp, hospedagem e suporte.
+- [Criação de Sites em Dois Irmãos](https://www.saulopavanello.com.br/criacao-de-sites-dois-irmaos): Sites para comércios, clínicas, restaurantes e prestadores de serviço de Dois Irmãos e do Vale dos Sinos.
 - [Landing Pages](https://www.saulopavanello.com.br/landing-pages): Páginas focadas em conversão para Google e Meta Ads, com formulário, WhatsApp e medição de leads.
 - [E-commerce](https://www.saulopavanello.com.br/ecommerce): Loja virtual sob medida com Pix, cartão, boleto, cálculo de frete e painel próprio, sem mensalidade de plataforma.
 - [Sistemas Empresariais & Web Apps](https://www.saulopavanello.com.br/web-apps): Sistemas web, SaaS, dashboards e portais sob medida para operações que não cabem mais em planilhas.

@@ -28,6 +28,7 @@ const additionalServiceGroups = [
   {
     title: "Web & negócios",
     links: [
+      { label: "Sites em Dois Irmãos", href: "/criacao-de-sites-dois-irmaos" },
       { label: "Landing Pages", href: "/landing-pages" },
       { label: "Lojas virtuais", href: "/ecommerce" },
       { label: "Portais e área do cliente", href: "/portais" },

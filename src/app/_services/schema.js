@@ -3,6 +3,19 @@
 
 const SITE = "https://www.saulopavanello.com.br";
 
+export function breadcrumbJsonLd(pageUrl, trail) {
+  return {
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}/#breadcrumb`,
+    itemListElement: [{ name: "Início", url: SITE }, ...trail].map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
 export function serviceJsonLd({
   path,
   name,
@@ -16,6 +29,7 @@ export function serviceJsonLd({
   return {
     "@context": "https://schema.org",
     "@graph": [
+      breadcrumbJsonLd(PAGE, [{ name, url: PAGE }]),
       {
         "@type": "Service",
         "@id": `${PAGE}/#service`,
